@@ -1,34 +1,10 @@
-<div align="center">
+# CMOS Logic Analyzer
 
-<!-- Static Header -->
-<h1 align="center">⚡ CMOS Logic Analyzer ⚡</h1>
-<h3 align="center">Circuit Design & Optimization | Visual Logic Simulation Tool</h3>
+![Digital circuit design · Python / CMOS / Logic Minimization](assets/repository-overview.png)
 
+A Python application that compares NAND+NOT and NOR+NOT CMOS implementations by modeling propagation delay, area, and power.
 
-
-
-<h3>🔬 Exact Delay • 📐 Area Optimization • 🔋 Power Analysis</h3>
-
-<!-- Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.7+-blue.svg?style=for-the-badge&logo=python" alt="Python">
-  <img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="License">
-  <img src="https://img.shields.io/badge/CMOS-Technology-purple.svg?style=for-the-badge" alt="CMOS">
-  <img src="https://img.shields.io/badge/Status-Active-success.svg?style=for-the-badge" alt="Status">
-</p>
-
-<!-- Navigation -->
-<p align="center">
-  <a href="#-features"><b>Features</b></a> •
-  <a href="#-installation"><b>Installation</b></a> •
-  <a href="#-usage"><b>Usage</b></a> •
-  <a href="#-formulas"><b>Formulas</b></a> •
-  <a href="#-contributing"><b>Contributing</b></a>
-</p>
-
----
-
-</div>
+[Installation](#-installation) · [Usage](#-usage) · [Formulas](#-mathematical-formulas) · [Screenshots](#-screenshots) · [License](#-license)
 
 ## 📖 Overview
 
